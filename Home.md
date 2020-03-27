@@ -1,7 +1,7 @@
 Welcome to the androiddata wiki!
 
 # Java SE
-* [java基础](https://github.com/wangyujian/wananzhuo/wiki/java%E5%9F%BA%E7%A1%80)
+* java基础
 * java进阶
 * 疑难点
 * 面试
